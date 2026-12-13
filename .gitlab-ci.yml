@@ -10,7 +10,7 @@ default:
     # dedicated pins jobs to the OVH Dedicated Runners pool.
     - company
     - linux
-    - x86
+    - amd64
     - dedicated
 
 include:
